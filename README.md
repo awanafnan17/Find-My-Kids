@@ -1,8 +1,8 @@
-# FMKs
+# Find My Kids
 
-[![Public release audit](https://github.com/awanafnan17/FMKs/actions/workflows/public-release-audit.yml/badge.svg)](https://github.com/awanafnan17/FMKs/actions/workflows/public-release-audit.yml)
+[![Public release audit](https://github.com/awanafnan17/Find-My-Kids/actions/workflows/public-release-audit.yml/badge.svg)](https://github.com/awanafnan17/Find-My-Kids/actions/workflows/public-release-audit.yml)
 
-FMKs is a documented Android compatibility-engineering study. I reverse engineered a packaged mobile application at the Smali and resource level, mapped its runtime and interface assumptions, and developed a Wear OS round-screen prototype targeted at Galaxy Watch 8 class hardware.
+Find My Kids is a documented Android compatibility-engineering study. I reverse engineered a packaged mobile application at the Smali and resource level, mapped its runtime and interface assumptions, and developed a Wear OS round-screen prototype targeted at Galaxy Watch 8 class hardware.
 
 The work involved full-package static analysis, iterative APK rebuilding, manifest adaptation, small-screen density experiments, map interaction changes, round-display layout corrections, emulator diagnostics, signing, and repeated runtime validation.
 
